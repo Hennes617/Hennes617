@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on a data scraper for the German Weather Service (DWD) open data server.
+🔭 I’m currently working on a service that continuously monitors radio signals using SDR and GRAVES radar to automatically detect, analyze, and visualize potential meteor echoes in real time.
 
 
 # 💻 Tech Stack:
